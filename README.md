@@ -6,8 +6,8 @@
 
 **[Benchmarking MCP Vulnerability Detection from a Paired Evaluation Perspective](https://doi.org/10.1145/3803437.3805534)**
 
-Zhenghao Tang<sup>*</sup>, **Zhenyu Zang**<sup>*</sup>, Kaifeng Huang<br>
-<sup>*</sup> 共同第一作者 · Equal contribution
+Zhenghao Tang<sup>&#42;</sup>, **Zhenyu Zang**<sup>&#42;</sup>, Kaifeng Huang<br>
+<sup>&#42;</sup> 共同第一作者 · Equal contribution
 
 [LLMSC 2026](https://llmsc.github.io/) · FSE Companion ’26 · pp. 1578–1583
 
