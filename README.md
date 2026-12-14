@@ -2,6 +2,24 @@
 
 目前在 **MiniMax** 从事 **AI Infra** 实习，主要负责模型管理和自动评测。
 
+## 暑期学习项目 · 2026
+
+### [mini-malloc](https://github.com/yuyu-yu-yu/mini-malloc) · C++17
+
+参照 xv6 的内存管理机制，用 C++ 模拟了从 `malloc` 到物理页分配的完整流程，实现了堆扩展、虚拟页映射和物理页回收。
+
+分配器用按地址排列的循环链表管理空闲块。分配时按需拆分大块，释放时合并前后相邻的空闲块，减少外部碎片。堆空间不足时，每次至少扩展 4 KiB，减少连续申请小块内存时的扩堆次数。
+
+[分配器实现](https://github.com/yuyu-yu-yu/mini-malloc/blob/main/src/mini_malloc.cpp) · [页映射与回收](https://github.com/yuyu-yu-yu/mini-malloc/blob/main/src/virtual_memory.cpp)
+
+### [mini-GEMM](https://github.com/yuyu-yu-yu/mini-gemm) · CUDA
+
+实现了朴素和分块两种 FP32 矩阵乘法内核，用 CPU 参考实现校验计算结果，并通过 CUDA Event 测量内核耗时。
+
+分块版本中，每个 16 × 16 线程块将两个输入矩阵的子块载入共享内存，供块内线程复用，减少对全局内存的重复读取。在 RTX 4060 Laptop GPU 上计算两个 2048 × 2048 矩阵的乘积时，内核平均耗时从 **18.830 ms 降至 14.403 ms**，加速比为 **1.31×**。
+
+[分块内核](https://github.com/yuyu-yu-yu/mini-gemm/blob/main/src/tiled_gemm.cu) · [基准测试](https://github.com/yuyu-yu-yu/mini-gemm/blob/main/benchmarks/benchmark.cu)
+
 ## 开源贡献 · Open Source Contributions
 
 我用 OpenAI Codex 辅助撰写和校验了两份英文证明，均已合并并收录于 [The Book of Statistical Proofs](https://statproofbook.github.io/)。
