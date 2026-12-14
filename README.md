@@ -2,6 +2,15 @@
 
 目前在 **MiniMax** 从事 **AI Infra** 实习，主要负责模型管理和自动评测。
 
+## 论文 · Publications
+
+**[Benchmarking MCP Vulnerability Detection from a Paired Evaluation Perspective](https://doi.org/10.1145/3803437.3805534)**
+
+Zhenghao Tang<sup>*</sup>, **Zhenyu Zang**<sup>*</sup>, Kaifeng Huang<br>
+<sup>*</sup> 共同第一作者 · Equal contribution
+
+[LLMSC 2026](https://llmsc.github.io/) · FSE Companion ’26 · pp. 1578–1583
+
 ## 暑期学习项目 · 2026
 
 ### [mini-malloc](https://github.com/yuyu-yu-yu/mini-malloc) · C++17
